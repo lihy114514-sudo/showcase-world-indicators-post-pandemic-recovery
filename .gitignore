@@ -1,0 +1,35 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+.DS_Store
+
+# Downloaded and generated data remain local. The pipeline rebuilds them from the WDI API.
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Local Streamlit configuration and exports
+.streamlit/secrets.toml
+exports/
+
+# Private inputs, credentials and local exports
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.docx
+*.pdf
+*.ipynb
+.ipynb_checkpoints/
+coursework/
+assignment/
+*.zip
+*.pth
+*.pt
+*.joblib
+*.xlsx
+*.csv
